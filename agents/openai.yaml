@@ -1,0 +1,4 @@
+interface:
+  display_name: "God's Eye"
+  short_description: "Find public places with coordinates and a Google Maps link"
+  default_prompt: "Use $gods-eye to identify the public place shown and return its exact coordinates and a Google Maps link."
